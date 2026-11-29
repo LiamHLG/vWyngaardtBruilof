@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sarah & James | Our Wedding</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <a href="#home" class="nav-logo">S &amp; J</a>
+    <button class="nav-toggle" aria-label="Open menu">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="#story">Our Story</a></li>
+      <li><a href="#details">Details</a></li>
+      <li><a href="#schedule">Schedule</a></li>
+      <li><a href="#travel">Travel</a></li>
+      <li><a href="#rsvp">RSVP</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <header id="home" class="hero">
+    <div class="hero-content">
+      <p class="hero-pre">We're getting married</p>
+      <h1>Sarah <span>&amp;</span> James</h1>
+      <p class="hero-date">Saturday, 17 April 2027 · Stellenbosch</p>
+      <div id="countdown" class="countdown">
+        <div><span id="days">0</span><small>Days</small></div>
+        <div><span id="hours">0</span><small>Hours</small></div>
+        <div><span id="minutes">0</span><small>Minutes</small></div>
+        <div><span id="seconds">0</span><small>Seconds</small></div>
+      </div>
+      <a href="#rsvp" class="btn">RSVP Now</a>
+    </div>
+  </header>
+
+  <!-- Our Story -->
+  <section id="story" class="section">
+    <h2>Our Story</h2>
+    <div class="story-grid">
+      <div class="story-item">
+        <h3>How We Met</h3>
+        <p>Write a short paragraph about how the couple met.</p>
+      </div>
+      <div class="story-item">
+        <h3>The Proposal</h3>
+        <p>Share the proposal story here.</p>
+      </div>
+      <div class="story-item">
+        <h3>What's Next</h3>
+        <p>A line or two about their future together.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Details -->
+  <section id="details" class="section section-alt">
+    <h2>The Details</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Ceremony</h3>
+        <p><strong>15:00</strong></p>
+        <p>Venue Name<br>123 Wine Route, Stellenbosch</p>
+        <a href="https://maps.google.com" target="_blank" class="link">View Map →</a>
+      </div>
+      <div class="card">
+        <h3>Reception</h3>
+        <p><strong>18:00</strong></p>
+        <p>Same venue, the Barrel Hall</p>
+        <a href="https://maps.google.com" target="_blank" class="link">View Map →</a>
+      </div>
+      <div class="card">
+        <h3>Dress Code</h3>
+        <p><strong>Formal / Black Tie Optional</strong></p>
+        <p>The ceremony is on grass, so comfortable shoes are a good idea.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Schedule -->
+  <section id="schedule" class="section">
+    <h2>Schedule</h2>
+    <ul class="timeline">
+      <li><span class="time">14:30</span><span class="event">Guests arrive</span></li>
+      <li><span class="time">15:00</span><span class="event">Ceremony</span></li>
+      <li><span class="time">16:00</span><span class="event">Canapés &amp; drinks</span></li>
+      <li><span class="time">18:00</span><span class="event">Reception &amp; dinner</span></li>
+      <li><span class="time">20:30</span><span class="event">First dance &amp; party</span></li>
+      <li><span class="time">00:00</span><span class="event">Carriages</span></li>
+    </ul>
+  </section>
+
+  <!-- Travel -->
+  <section id="travel" class="section section-alt">
+    <h2>Travel &amp; Accommodation</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Getting There</h3>
+        <p>About 45 minutes from Cape Town International Airport. Free parking is available at the venue.</p>
+      </div>
+      <div class="card">
+        <h3>Where to Stay</h3>
+        <p>Hotel One – 5 min away<br>Guesthouse Two – 10 min away</p>
+        <p>Mention the wedding for a discounted rate.</p>
+      </div>
+      <div class="card">
+        <h3>Transport</h3>
+        <p>A shuttle will run from the recommended hotels to the venue and back.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- RSVP -->
+  <section id="rsvp" class="section">
+    <h2>RSVP</h2>
+    <p class="section-sub">Please reply by 1 March 2027</p>
+    <form id="rsvp-form" class="rsvp-form">
+      <input type="text" name="name" placeholder="Full name" required>
+      <input type="email" name="email" placeholder="Email address" required>
+      <select name="attending" required>
+        <option value="">Will you be attending?</option>
+        <option value="yes">Joyfully accepts</option>
+        <option value="no">Regretfully declines</option>
+      </select>
+      <select name="guests">
+        <option value="1">1 guest</option>
+        <option value="2">2 guests</option>
+      </select>
+      <textarea name="dietary" rows="3" placeholder="Dietary requirements or a note for the couple"></textarea>
+      <button type="submit" class="btn">Send RSVP</button>
+      <p id="rsvp-message" class="rsvp-message"></p>
+    </form>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section section-alt">
+    <h2>FAQ</h2>
+    <div class="faq">
+      <details>
+        <summary>Can I bring a plus one?</summary>
+        <p>If your invitation includes a plus one, it will be addressed to both of you.</p>
+      </details>
+      <details>
+        <summary>Are kids welcome?</summary>
+        <p>We love your little ones, but this is an adults-only celebration.</p>
+      </details>
+      <details>
+        <summary>Is there a gift registry?</summary>
+        <p>Your presence is the best gift. If you'd like to give something, you can find our registry here.</p>
+      </details>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>Sarah &amp; James · 17.04.2027</p>
+    <p>Made with love</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
