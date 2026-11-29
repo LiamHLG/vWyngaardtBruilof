@@ -1,5 +1,5 @@
 // ---------- Countdown ----------
-const weddingDate = new Date('2027-04-17T15:00:00+02:00'); // change to the real date/time
+const weddingDate = new Date('2027-04-01T15:00:00+02:00'); // change to the real date/time
 
 function updateCountdown() {
   const diff = weddingDate - new Date();

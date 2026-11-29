@@ -1,9 +1,9 @@
 :root {
   --cream: #faf7f2;
-  --sage: #8a9a7b;
-  --sage-dark: #5f6f52;
-  --gold: #b8975a;
-  --text: #3a3a3a;
+  --dark-chocolate: #291c04;
+  --chocolate-brown: #483126;
+  --gold: #855f19;
+  --text: #000000;
   --white: #ffffff;
   --serif: 'Cormorant Garamond', serif;
   --sans: 'Lato', sans-serif;
@@ -61,19 +61,25 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 }
 
 /* ---------- Hero ---------- */
+.hero-bg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 70px;  
+}
+
 .hero {
-  min-height: 100vh;
+  aspect-ratio: 1920 / 1080;   /* change to 2.png's real width / height */
   display: flex;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 6rem 1.5rem 3rem;
-  /* Swap this for a photo of the couple: url('couple.jpg') center/cover */
+  padding: 3rem 1.5rem;
   background:
-    linear-gradient(rgba(0,0,0,0.35), rgba(0,0,0,0.35)),
-    linear-gradient(135deg, var(--sage) 0%, var(--sage-dark) 100%);
+    url('Designs/2.png') center / cover no-repeat;
   color: var(--white);
 }
+
 .hero-pre {
   letter-spacing: 4px;
   text-transform: uppercase;
@@ -112,7 +118,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   cursor: pointer;
   transition: background 0.2s;
 }
-.btn:hover { background: var(--sage-dark); }
+.btn:hover { background: var(--chocolate-brown); }
 .link { color: var(--gold); text-decoration: none; font-weight: 700; font-size: 0.9rem; }
 
 /* ---------- Sections ---------- */
