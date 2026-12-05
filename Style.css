@@ -38,7 +38,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .nav-logo {
   font-family: var(--serif);
   font-size: 1.6rem;
-  color: var(--sage-dark);
+  color: var(--chocolate-brown);
   text-decoration: none;
 }
 .nav-links { display: flex; gap: 1.8rem; list-style: none; }
@@ -57,51 +57,52 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   border: none;
   font-size: 1.6rem;
   cursor: pointer;
-  color: var(--sage-dark);
+  color: var(--chocolate-brown);
 }
 
 /* ---------- Hero ---------- */
-.hero-bg {
-  display: block;
-  width: 100%;
-  height: auto;
-  margin-top: 70px;  
+/* ---------- Hero ---------- */
+.hero {
+  margin-top: 70px;          /* space for the fixed nav */
 }
 
-.hero {
-  aspect-ratio: 1920 / 1080;   /* change to 2.png's real width / height */
+.hero-img {
+  display: block;            /* removes the tiny gap under images */
+  width: 100%;
+  height: auto;
+}
+
+.hero-bottom {
+  position: relative;        /* lets the text sit on top of 2.png */
+}
+
+.hero-content {
+  position: absolute;
+  inset: 0;                  /* covers the whole of 2.png */
   display: flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 3rem 1.5rem;
-  background:
-    url('Designs/2.png') center / cover no-repeat;
   color: var(--white);
+  padding: 0 1rem;
 }
 
-.hero-pre {
-  letter-spacing: 4px;
-  text-transform: uppercase;
-  font-size: 0.85rem;
-}
 .hero h1 {
-  font-size: clamp(3rem, 9vw, 6rem);
+  font-size: clamp(2rem, 9vw, 6rem);   /* shrinks with the screen */
   line-height: 1.1;
-  margin: 1rem 0;
 }
 .hero h1 span { font-style: italic; color: var(--gold); }
-.hero-date { font-size: 1.1rem; letter-spacing: 1px; }
 
 .countdown {
   display: flex;
   justify-content: center;
-  gap: 1.5rem;
-  margin: 2.5rem 0;
+  gap: clamp(0.6rem, 3vw, 1.5rem);
+  margin-top: clamp(1rem, 4vw, 2.5rem);
 }
-.countdown div { display: flex; flex-direction: column; min-width: 60px; }
-.countdown span { font-family: var(--serif); font-size: 2.5rem; }
-.countdown small { font-size: 0.7rem; letter-spacing: 2px; text-transform: uppercase; }
+.countdown div { display: flex; flex-direction: column; min-width: 50px; }
+.countdown span { font-family: var(--serif); font-size: clamp(1.4rem, 6vw, 2.5rem); line-height: 1.2; }
+.countdown small { font-size: clamp(0.55rem, 2vw, 0.7rem); letter-spacing: 2px; text-transform: uppercase; }
 
 /* ---------- Buttons & links ---------- */
 .btn {
@@ -135,7 +136,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .section-alt > * { max-width: 1100px; margin-left: auto; margin-right: auto; }
 .section h2 {
   font-size: 2.8rem;
-  color: var(--sage-dark);
+  color: var(--chocolate-brown);
   margin-bottom: 3rem;
 }
 .section h2::after {
@@ -167,7 +168,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   border: 1px solid #e8e2d6;
   background: var(--cream);
 }
-.card h3 { font-size: 1.7rem; color: var(--sage-dark); margin-bottom: 1rem; }
+.card h3 { font-size: 1.7rem; color: var(--chocolate-brown); margin-bottom: 1rem; }
 .card p { margin-bottom: 0.8rem; }
 
 /* ---------- Timeline ---------- */
@@ -200,7 +201,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .rsvp-form input:focus,
 .rsvp-form select:focus,
 .rsvp-form textarea:focus { outline: 1px solid var(--gold); }
-.rsvp-message { color: var(--sage-dark); font-style: italic; min-height: 1.5rem; }
+.rsvp-message { color: var(--chocolate-brown); font-style: italic; min-height: 1.5rem; }
 
 /* ---------- FAQ ---------- */
 .faq { max-width: 700px; text-align: left; }
@@ -209,7 +210,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   cursor: pointer;
   font-family: var(--serif);
   font-size: 1.3rem;
-  color: var(--sage-dark);
+  color: var(--chocolate-brown);
 }
 .faq p { margin-top: 0.8rem; }
 
@@ -217,7 +218,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .footer {
   text-align: center;
   padding: 3rem 1rem;
-  background: var(--sage-dark);
+  background: var(--chocolate-brown);
   color: var(--white);
   font-family: var(--serif);
   font-size: 1.2rem;
@@ -236,6 +237,4 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
     gap: 1rem;
   }
   .nav-links.open { display: flex; }
-  .countdown { gap: 0.8rem; }
-  .countdown span { font-size: 1.8rem; }
 }
