@@ -1,5 +1,5 @@
 
-const RSVP_URL = 'https://script.google.com/macros/s/AKfycbxV68FF9ERo1tCG-JXv6BbI6fUYqncHJb7qiJ5HWrtFA-RcoqEm5tiuOVo88Oh9Na2y6g/exec';
+const RSVP_URL = 'https://script.google.com/macros/s/AKfycbyMTrW27l1o4gP6zSKRD2SV4LFkl-9f1OT8qjxcTpzCGNQQJx3UKbelXDoypxke0nljIA/exec';
 
 // Quiz questions: "answer" is the position of the correct option, counting from 0
 const quizQuestions = [
