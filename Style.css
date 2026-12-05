@@ -61,7 +61,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 }
 
 /* ---------- Hero ---------- */
-/* ---------- Hero ---------- */
 .hero {
   margin-top: 70px;          /* space for the fixed nav */
 }
@@ -122,6 +121,28 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .btn:hover { background: var(--chocolate-brown); }
 .link { color: var(--gold); text-decoration: none; font-weight: 700; font-size: 0.9rem; }
 
+/* ---------- Section buttons ---------- */
+.section-btn { margin-top: 2.5rem; }
+
+/* ---------- Colour palette ---------- */
+.palette { margin-top: 3.5rem; }
+.palette h3 { font-size: 1.7rem; color: var(--chocolate-brown); margin-bottom: 0.5rem; }
+.palette p { font-style: italic; margin-bottom: 1.5rem; }
+.swatches {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+}
+.swatch { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
+.swatch span {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+.swatch small { font-size: 0.75rem; letter-spacing: 1px; text-transform: uppercase; }
+
 /* ---------- Sections ---------- */
 .section {
   padding: 6rem 1.5rem;
@@ -156,6 +177,35 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   gap: 2.5rem;
 }
 .story-item h3 { font-size: 1.6rem; color: var(--gold); margin-bottom: 0.5rem; }
+
+/* ---------- Quiz ---------- */
+.quiz { max-width: 600px; margin: 0 auto; }
+.quiz-progress {
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.quiz-question {
+  font-size: 1.8rem;
+  color: var(--chocolate-brown);
+  margin: 0.5rem 0 1.5rem;
+}
+.quiz-options { display: grid; gap: 0.8rem; }
+.quiz-option {
+  padding: 1rem;
+  border: 1px solid #d8d0c0;
+  background: var(--cream);
+  font-family: var(--sans);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s, border-color 0.2s;
+}
+.quiz-option:hover:not(:disabled) { border-color: var(--gold); }
+.quiz-option:disabled { cursor: default; }
+.quiz-option.correct { background: #A4AE98; border-color: #A4AE98; color: var(--white); }
+.quiz-option.wrong   { background: #C89A9A; border-color: #C89A9A; color: var(--white); }
+.quiz p { margin-bottom: 1.5rem; }
 
 /* ---------- Cards ---------- */
 .cards {
@@ -202,6 +252,12 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .rsvp-form select:focus,
 .rsvp-form textarea:focus { outline: 1px solid var(--gold); }
 .rsvp-message { color: var(--chocolate-brown); font-style: italic; min-height: 1.5rem; }
+
+.rsvp-form select:disabled {
+  background: #eeeeee;
+  color: #999999;
+  cursor: not-allowed;
+}
 
 /* ---------- FAQ ---------- */
 .faq { max-width: 700px; text-align: left; }
