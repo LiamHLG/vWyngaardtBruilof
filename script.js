@@ -85,7 +85,7 @@ if (quizEl) {
     const item = quizQuestions[current];
 
     quizEl.innerHTML = `
-      <p class="quiz-progress">Vraag ${current + 1} van ${quizQuestions.length}</p>
+      <p class="quiz-progress">Vraag ${current + 1} van ${quizQuestions.length}</p> 
       <h3 class="quiz-question">${item.q}</h3>
       <div class="quiz-options">
         ${item.options.map((opt, i) =>
