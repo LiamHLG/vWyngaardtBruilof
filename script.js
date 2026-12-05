@@ -9,13 +9,8 @@ const quizQuestions = [
     answer: 1
   },
   {
-<<<<<<< HEAD:Script.js
-    q: 'Wie het hulle aan mekaar voorgestel?', 
-    options: ["Kyla se ma", "Steven se broer", "'n Kollega", "'n Vriend van varsity"],
-=======
     q: 'Wie het hulle aan mekaar voorgestel?',
-    options: ["Kyla se ma", "Steven se broer", "'n Kollega", "'n Vriend van varsity"], 
->>>>>>> origin/main:script.js
+    options: ["Kyla se ma", "Steven se broer", "'n Kollega", "'n Vriend van varsity"],
     answer: 2
   },
   {
