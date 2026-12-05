@@ -9,7 +9,7 @@ const quizQuestions = [
     answer: 1
   },
   {
-    q: 'Wie het hulle aan mekaar voorgestel?',
+    q: 'Wie het hulle aan mekaar voorgestel?', 
     options: ["Kyla se ma", "Steven se broer", "'n Kollega", "'n Vriend van varsity"],
     answer: 2
   },
