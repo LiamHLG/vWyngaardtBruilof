@@ -20,7 +20,7 @@ const quizQuestions = [
   },
   {
     q: 'Wat het hulle saam gekyk na hul eerste uitnodiging?',
-    options: ["'n Fliek", 'Krieket', 'Netflix', 'Rugby'],
+    options: ["'n Fliek", 'Krieket', 'Netflix', 'Rugby'], 
     answer: 3
   },
   {
