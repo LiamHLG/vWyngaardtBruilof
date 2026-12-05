@@ -5,7 +5,7 @@
   --gold: #855f19;
   --text: #000000;
   --white: #ffffff;
-  --serif: 'Cormorant Garamond', serif;
+  --serif: 'Cormorant Garamond', serif; 
   --sans: 'Lato', sans-serif;
 }
 
@@ -292,5 +292,5 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
     padding: 1rem 2rem;
     gap: 1rem;
   }
-  .nav-links.open { display: flex; }
+  .nav-links.open { display: flex; } 
 }
