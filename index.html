@@ -26,10 +26,15 @@
 
   <!-- Hero -->
   <header id="home" class="hero">
-    <img src="Designs/1.png" alt="" class="hero-img">
+    <img src="Designs/1.jpg" alt="" class="hero-img">
 
     <div class="hero-bottom">
-      <img src="Designs/2.png" alt="" class="hero-img">
+      <img src="Designs/logo-design.png" alt="Steven &amp; Kyla" class="hero-logo">
+
+      <div class="hero-doodles" aria-hidden="true">
+        <img src="Designs/3.png" alt="" class="doodle doodle-glass">
+        <img src="Designs/4.png" alt="" class="doodle doodle-tower">
+      </div>
 
       <div class="hero-content">
         <h1>Steven <span>&amp;</span> Kyla</h1>
@@ -42,6 +47,13 @@
       </div>
     </div>
   </header>
+
+    <!-- Photos -->
+  <div class="photo-row">
+    <img src="Designs/Eerste.jpg" alt="Steven en Kyla">
+    <img src="Designs/tweede.jpg" alt="Steven en Kyla">
+    <img src="Designs/derde.jpg" alt="Steven en Kyla">
+  </div>
 
   <!-- Our Story -->
   <section id="story" class="section"> 
@@ -87,6 +99,7 @@
   <!-- Details -->
   <section id="details" class="section section-alt">
     <h2>Die Details</h2>
+    <img src ="Designs/Koevert.png" alt="Koevert" height="100%" width="100%">
     <div class="cards">
       <div class="card">
         <h3>Seremonie</h3>
@@ -95,14 +108,9 @@
         <a href="https://www.google.com/maps/place/Bell+and+Blossom+Wedding+Venue/@-25.6612064,28.2454221,17z/data=!3m1!4b1!4m6!3m5!1s0x1ebfdef28dadcd2b:0xe2ed0c8acdf39e56!8m2!3d-25.6612113!4d28.247997!16s%2Fg%2F1tfn5mdj?entry=ttu&g_ep=EgoyMDI2MTEyMy4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="link">Sien Kaart →</a>
       </div>
       <div class="card">
-        <h3>Onthaal</h3>
-        <p><strong>18:00</strong></p>
-        <p>Selfde venue</p>
-        </div>
-      <div class="card">
         <h3>Dress Code</h3>
         <p><strong>Semi Formal - Elegant Autumn</strong></p>
-        <p>(extra details about the dress code?)</p>
+        <p>Kom in toepaslike gemaklike klere</p>
       </div>
     </div>
      <div class="palette">
@@ -128,8 +136,8 @@
     <h2>Tydlyn</h2>
     <ul class="timeline">
       <li><span class="time">13:00</span><span class="event">Gaste Ariveer</span></li>
-      <li><span class="time">13:30</span><span class="event">Seremonie</span></li>
-      <li><span class="time">14:15</span><span class="event">Cofetti</span></li>
+      <li><span class="time">13:45</span><span class="event">Seremonie</span></li>
+      <li><span class="time">14:45</span><span class="event">Cofetti</span></li>
       <li><span class="time">15:00</span><span class="event">Canapés</span></li>
       <li><span class="time">15:15</span><span class="event">Koek Sny</span></li>
       <li><span class="time">15:30</span><span class="event">Fotos</span></li>
@@ -148,7 +156,7 @@
     <div class="cards">
       <div class="card">
         <h3>Getting There</h3>
-        <p>(wil julle iets by sit oor hoe om daar te kom?)</p>
+        <p>Wanneer julle die reis na die Venue aanpak, wees ingelig dat die pad bietjie vervalle is.</p>
       </div>
       <div class="card">
         <h3>Where to Stay</h3>
@@ -170,10 +178,6 @@
         <option value="yes">Vreudgelik Ja!</option>
         <option value="no">Ongelukkig nie</option>
       </select>
-      <select name="guests">
-        <option value="1">1 gas</option>
-        <option value="2">2 gaste</option>
-      </select>
       <textarea name="dietary" rows="3" placeholder="Enige liedjie versoek?"></textarea>
       <button type="submit" class="btn">Stuur RSVP</button>
       <p id="rsvp-message" class="rsvp-message"></p>
@@ -185,16 +189,38 @@
     <h2>V&A</h2>
     <div class="faq">
       <details>
-        <summary>Kan ek 'n metgesel bring?</summary>
-        <p>As die uitnodiging stipileer oor 'n metgesel, sal dit aan beide van julle gerig wees.</p>
+        <summary>Mag ek 'n ekstra gas (+1) saambring?</summary>
+        <p>Ons vra vriendelik dat slegs die gaste wat op die uitnodiging genoem word, die troue bywoon. Ongelukkig kan ons nie ekstra gaste of +1's akkommodeer nie. Dankie dat julle ons wense en spesiale dag respekteer.</p>
       </details>
       <details>
         <summary>Is kinders welkom?</summary>
-        <p>Yes, julle kiddies is welkom.</p>
+        <p>Ja, kinders is welkom! Ons vra net dat julle dit asseblief vooraf met ons bespreek sodat ons die nodige reëlings kan tref.</p>
       </details>
       <details>
         <summary>Is daar 'n geskenk register?</summary>
         <p>Ja, ons het 'n geskenk register op [weblink], maar asb moenie verplig voel om 'n geskenk te koop nie, 'n bydra met geldjies is ook welkom.</p>
+      </details>
+      <details>
+        <summary>Mag ons ons eie alkoholiese en nie-alkoholiese drankies saambring?</summary>
+        <p>Nee, geen drankies van buite mag na die venue gebring word nie. Die venue het sy eie kroeg waar gaste drankies kan koop met kontant of kaart.
+           <br/>Kurkfooie word wel toegelaat vir 750 ml-wyn en vonkelwyn, met 'n maksimum van 3 bottels per tafel. Dit sluit sjampanjestorings en -mure in.
+            <br/>Alkohol mag ook nie as geskenke tussen die bruidspaar en gaste uitgeruil word nie.
+            <br/>Indien 'n gas met alkohol van buite betrap word, sal dit gekonfiskeer word en kan die bruidspaar hul volle breekskadedeposito verbeur.</p>
+      </details>
+      <details>
+        <summary>Mag ons ons eie wyn en vonkelwyn saambring?</summary>
+        <p>Ja, julle mag julle eie wyn en vonkelwyn saambring. Kurkfooie geld vir alle 750 ml-bottels, alkoholies en nie-alkoholies.
+          <br/>Ongelukkig word kurkfooie nie terugbetaal vir bottels wat nie oopgemaak word nie. Kurkfooie is ook nie beskikbaar vir sterk drank of enige ander drankies nie.</p>
+      </details>
+      <details>
+        <summary>Kan ons 'n kroegrekening (Bar Tab) reël?</summary>
+        <p>Ja, die bruidspaar kan vooraf 'n kroegrekening betaal. Indien die bedrag gedurende die geleentheid verhoog moet word, moet dit vooraf met kontant of 'n kredietkaart betaal word. Gaste mag nie individuele kroegrekeninge hê nie.
+          <br/>Enige ongebruikte bedrag sal binne 3 weke ná die troue terugbetaal word. Indien daar met 'n kredietkaart betaal is, sal 'n 3%-transaksiefooi afgetrek word.
+          <br/>Die kroegrekening en kurkgeld moet 3 weke voor die troudatum betaal word.</p>
+      </details>
+      <details>
+        <summary>Is daar Wi-Fi by die venue beskikbaar?</summary>
+        <p>Ja, gratis Wi-Fi is beskikbaar in al die algemene areas van die venue. Die internetspoed is 10 Mbps. Neem asseblief kennis dat die venue nie verantwoordelik gehou kan word vir enige probleme of vertragings met die Wi-Fi nie.</p>
       </details>
     </div>
   </section>

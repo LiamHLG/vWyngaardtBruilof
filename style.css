@@ -71,20 +71,61 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   height: auto;
 }
 
+.hero-logo {
+  position: absolute;
+  top: 0;                          /* the seam between the two images */
+  left: 50%;
+  transform: translate(-50%, -50%); /* centres the logo on the seam */
+  width: 16%;                      /* a % of the screen width, so it scales like the images */
+  height: auto;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* ---------- Hero doodles ---------- */
+.hero-doodles {
+  position: absolute;
+  inset: 0;              /* covers the whole brown area */
+  overflow: hidden;      /* cuts off the parts that go past the edges */
+  z-index: 0;
+  pointer-events: none;
+}
+
+.doodle {
+  position: absolute;
+  height: auto;
+}
+
+/* Single glass: top right, half off the edge */
+.doodle-glass {
+  width: 20%;
+  top: -2%;
+  right: -1%;
+  transform: rotate(25deg);
+}
+
+/* Glass tower: bottom left, half off the edge */
+.doodle-tower {
+  width: 20%;
+  bottom: -1%;
+  left: 0%;
+}
+
 .hero-bottom {
-  position: relative;        /* lets the text sit on top of 2.png */
+  position: relative;               /* the logo still sits on the seam */
+  background: var(--chocolate-brown);
 }
 
 .hero-content {
-  position: absolute;
-  inset: 0;                  /* covers the whole of 2.png */
+  position: relative;    /* new */
+  z-index: 1;            /* new: keeps the text above the doodles */
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
   text-align: center;
   color: var(--white);
-  padding: 0 1rem;
+  padding: 12% 4rem 11rem;
 }
 
 .hero h1 {
@@ -102,6 +143,23 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .countdown div { display: flex; flex-direction: column; min-width: 50px; }
 .countdown span { font-family: var(--serif); font-size: clamp(1.4rem, 6vw, 2.5rem); line-height: 1.2; }
 .countdown small { font-size: clamp(0.55rem, 2vw, 0.7rem); letter-spacing: 2px; text-transform: uppercase; }
+
+/* ---------- Photo row ---------- */
+.photo-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);   /* 3 equal columns */
+  gap: 0rem;
+  padding: 0rem;
+}
+
+.photo-row img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;     /* all three photos get the same portrait shape */
+  object-fit: cover;       /* fills the shape without stretching the photo */
+}
+
+
 
 /* ---------- Buttons & links ---------- */
 .btn {

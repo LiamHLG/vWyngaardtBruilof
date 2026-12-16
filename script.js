@@ -24,7 +24,37 @@ const quizQuestions = [
     answer: 3
   },
   {
-    q: 'Wie het eerste "Ek is lief vir jou" gesê?',   // couple to fill in
+    q: 'Wie het eerste "Ek is lief vir jou" gesê?',   
+    options: ['Steven', 'Kyla'],
+    answer: 0
+  },
+  {
+    q: 'Wie het vir Kyla eerste gevra om saam met hulle rugby te gaan kyk na hulle eerste date?',   
+    options: ['Steven', 'Steven se pa','Werner'],
+    answer: 1
+  },
+  {
+    q: 'Wie het eerste verlief geraak?',   
+    options: ['Steven', 'Kyla','Albei se asem was gelyk weg geslaap'],
+    answer: 2
+  },
+  {
+    q: 'Hoe lank is Kyla en Steven saam?', 
+    options: ['4 Jaar', '2 Maande','N ewigheid'],
+    answer: 0
+  },
+  {
+    q: 'Wat is hulle gunsteling ding om saam te doen?', 
+    options: ['Hiking', 'Sushi date','MMA sparing'],
+    answer: 1
+  },
+  {
+    q: 'Meer waarskynlik om te verdwaal?', 
+    options: ['Steven', 'Kyla'],
+    answer: 1
+  },
+  {
+    q: 'Wie is meer romanties?', 
     options: ['Steven', 'Kyla'],
     answer: 0
   }
@@ -156,7 +186,7 @@ if (rsvpForm) {
 
   // Grey out the guest count when "no" is selected
   function updateGuests() {
-    guestsSelect.disabled = attendingSelect.value === 'no';
+    if (guestsSelect) guestsSelect.disabled = attendingSelect.value === 'no';
   }
   attendingSelect.addEventListener('change', updateGuests);
 
