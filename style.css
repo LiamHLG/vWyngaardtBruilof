@@ -76,7 +76,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   top: 0;                          /* the seam between the two images */
   left: 50%;
   transform: translate(-50%, -50%); /* centres the logo on the seam */
-  width: 16%;                      /* a % of the screen width, so it scales like the images */
+  width: 30%;                      /* a % of the screen width, so it scales like the images */
   height: auto;
   z-index: 2;
   pointer-events: none;
@@ -125,7 +125,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   justify-content: center;
   text-align: center;
   color: var(--white);
-  padding: 12% 4rem 11rem;
+  padding: 12% 8rem 8rem;
 }
 
 .hero h1 {
@@ -188,8 +188,9 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .palette p { font-style: italic; margin-bottom: 1.5rem; }
 .swatches {
   display: grid;
-  grid-template-columns: repeat(auto-fit, 100px);   /* every column the same width */
+  grid-template-columns: repeat(auto-fit, 100px);
   justify-content: center;
+  align-items: start;             /* every swatch starts at the top of its row */
   gap: 1.5rem 1rem;
 }
 .swatch {
@@ -200,12 +201,16 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   text-align: center;
 }
 .swatch span {
+  display: block;
+  flex-shrink: 0;                 /* the circle never gets squashed */
   width: 70px;
   height: 70px;
   border-radius: 50%;
   box-shadow: 0 2px 6px rgba(0,0,0,0.15);
 }
 .swatch small {
+  display: block;
+  min-height: 2.6em;              /* room for 2 lines, so every name takes the same space */
   font-size: 0.75rem;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -374,10 +379,14 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
     gap: 1rem;
   }
   .nav-links.open { display: flex; } 
-  .swatches { grid-template-columns: repeat(3, 1fr); }
+  .swatches {
+    grid-template-columns: repeat(3, 90px);   /* exactly 3 equal columns */
+    gap: 1.25rem 0.75rem;
+  }
   .swatch span { width: 55px; height: 55px; }
+  .swatch small { font-size: 0.65rem; letter-spacing: 0.5px; }
 
-    .photo-row {
+  .photo-row {
     grid-template-columns: repeat(3, minmax(0, 1fr));  /* keeps all 3 strictly inside the screen */
     gap: 0.25rem;
     padding: 0.25rem;
