@@ -187,19 +187,30 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .palette h3 { font-size: 1.7rem; color: var(--chocolate-brown); margin-bottom: 0.5rem; }
 .palette p { font-style: italic; margin-bottom: 1.5rem; }
 .swatches {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 100px);   /* every column the same width */
   justify-content: center;
-  gap: 1.5rem;
+  gap: 1.5rem 1rem;
 }
-.swatch { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
+.swatch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  text-align: center;
+}
 .swatch span {
   width: 70px;
   height: 70px;
   border-radius: 50%;
   box-shadow: 0 2px 6px rgba(0,0,0,0.15);
 }
-.swatch small { font-size: 0.75rem; letter-spacing: 1px; text-transform: uppercase; }
+.swatch small {
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
 
 /* ---------- Sections ---------- */
 .section {
@@ -251,19 +262,25 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 }
 .quiz-options { display: grid; gap: 0.8rem; }
 .quiz-option {
+  -webkit-appearance: none;     /* removes Safari's own button styling */
+  appearance: none;
+  border-radius: 0;
   padding: 1rem;
   border: 1px solid #d8d0c0;
   background: var(--cream);
+  color: var(--text);           /* stops iPhone's blue text */
+  -webkit-text-fill-color: currentColor;
   font-family: var(--sans);
   font-size: 1rem;
   cursor: pointer;
   transition: background 0.2s, border-color 0.2s;
 }
 .quiz-option:hover:not(:disabled) { border-color: var(--gold); }
-.quiz-option:disabled { cursor: default; }
+.quiz-option:disabled { cursor: default; opacity: 1; }   /* stops iPhone fading it */
+
+/* These must stay below the :disabled rule so they win */
 .quiz-option.correct { background: #A4AE98; border-color: #A4AE98; color: var(--white); }
 .quiz-option.wrong   { background: #C89A9A; border-color: #C89A9A; color: var(--white); }
-.quiz p { margin-bottom: 1.5rem; }
 
 /* ---------- Cards ---------- */
 .cards {
@@ -298,7 +315,6 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   gap: 1rem;
 }
 .rsvp-form input,
-.rsvp-form select,
 .rsvp-form textarea {
   padding: 0.9rem 1rem;
   border: 1px solid #d8d0c0;
@@ -315,6 +331,13 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   background: #eeeeee;
   color: #999999;
   cursor: not-allowed;
+}
+
+.rsvp-form select {
+  -webkit-appearance: none;
+  appearance: none;
+  border-radius: 0;
+  color: var(--text);
 }
 
 /* ---------- FAQ ---------- */
@@ -351,4 +374,21 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
     gap: 1rem;
   }
   .nav-links.open { display: flex; } 
+  .swatches { grid-template-columns: repeat(3, 1fr); }
+  .swatch span { width: 55px; height: 55px; }
+
+    .photo-row {
+    display: flex;
+    overflow-x: auto;                 /* allows swiping sideways */
+    scroll-snap-type: x mandatory;    /* snaps to one photo at a time */
+    gap: 0.5rem;
+    padding: 0.5rem;
+    scrollbar-width: none;            /* hides the scrollbar (Firefox) */
+  }
+  .photo-row::-webkit-scrollbar { display: none; }   /* hides it on iPhone/Chrome */
+
+  .photo-row img {
+    flex: 0 0 80%;                    /* each photo is 80% of the screen width */
+    scroll-snap-align: center;
+  }
 }
