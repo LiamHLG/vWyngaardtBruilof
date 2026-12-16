@@ -29,7 +29,7 @@ const quizQuestions = [
     answer: 0
   },
   {
-    q: 'Wie het vir Kyla eerste gevra om saam met hulle rugby te gaan kyk na hulle eerte date?',   
+    q: 'Wie het vir Kyla eerste gevra om saam met hulle rugby te gaan kyk na hulle eerste date?',   
     options: ['Steven', 'Steven se pa','Werner'],
     answer: 1
   },
