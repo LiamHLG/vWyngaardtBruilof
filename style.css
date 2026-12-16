@@ -378,17 +378,12 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   .swatch span { width: 55px; height: 55px; }
 
     .photo-row {
-    display: flex;
-    overflow-x: auto;                 /* allows swiping sideways */
-    scroll-snap-type: x mandatory;    /* snaps to one photo at a time */
-    gap: 0.5rem;
-    padding: 0.5rem;
-    scrollbar-width: none;            /* hides the scrollbar (Firefox) */
+    grid-template-columns: repeat(3, minmax(0, 1fr));  /* keeps all 3 strictly inside the screen */
+    gap: 0.25rem;
+    padding: 0.25rem;
   }
-  .photo-row::-webkit-scrollbar { display: none; }   /* hides it on iPhone/Chrome */
-
   .photo-row img {
-    flex: 0 0 80%;                    /* each photo is 80% of the screen width */
-    scroll-snap-align: center;
+    aspect-ratio: 2 / 3;       /* a bit taller, so each small photo shows more */
+    object-position: top;      /* keeps faces in view */
   }
 }
