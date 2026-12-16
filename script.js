@@ -186,7 +186,7 @@ if (rsvpForm) {
 
   // Grey out the guest count when "no" is selected
   function updateGuests() {
-    guestsSelect.disabled = attendingSelect.value === 'no';
+    if (guestsSelect) guestsSelect.disabled = attendingSelect.value === 'no';
   }
   attendingSelect.addEventListener('change', updateGuests);
 
