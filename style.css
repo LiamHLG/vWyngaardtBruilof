@@ -380,6 +380,11 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   font-family: var(--serif);
   font-size: 1.2rem;
 }
+.footer-img {
+  display: block;   
+  width: 100%;
+  height: auto;
+}
 
 /* ---------- Mobile ---------- */
 @media (max-width: 768px) {
