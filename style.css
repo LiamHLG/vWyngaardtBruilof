@@ -387,6 +387,14 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
   height: 100%;
   margin: 0 auto;
 }
+.footer-logo {
+  display: block;
+  width: min(220px, 55vw);
+  height: auto;
+  margin: 1.25rem auto 0;
+  -webkit-user-drag: none;
+  user-select: none;
+}
 
 /* ---------- Mobile ---------- */
 @media (max-width: 768px) {
